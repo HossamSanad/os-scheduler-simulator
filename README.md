@@ -33,6 +33,10 @@ Summary
 - A printout of the queues and memory after every clock cycle, with marked events (arrival, block, unblock, swap, finish)
 - A summary table at the end: arrival, finish, turnaround, cycles run, waiting time, blocks and swaps per process
 
+## Architecture
+
+![Kernel model: programs, round-robin scheduler, instruction interpreter, mutexes, system calls, MMU, 40-word main memory, disk and the 20-word process block](docs/architecture.drawio.svg)
+
 ## Run
 
 Java 17 or newer. No other dependencies.
